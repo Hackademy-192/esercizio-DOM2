@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>esercizio DOM</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container my-4">
+        <h1>Rubrica</h1>
+        <form id="formContatto" class="row g-2 mb-3">
+            <div class="col-12 col-md-5">
+                <input type="text" id="nome" class="form-control" placeholder="Nome" required>
+            </div>
+            <div class="col-12 col-md-5">
+                <input type="tel" id="telefono" class="form-control" placeholder="Telefono" required>
+             </div>
+            <div class="col-12 col-md-2">
+                <button type="submit" class="btn btn-primary w-100">Aggiungi</button>
+            </div>
+    </form>
+    <button id="btnMostra" class="btn btn-secondary mb-3">Mostra/Nascondi lista</button>
+    <table id="tabella" class="table table-striped">
+        <thead>
+            <tr>
+                <th>Nome</th>
+                <th>Telefono</th>
+                <th>Azioni</th>
+            </tr>
+        </thead>
+        <tbody id="corpoTabella"></tbody>
+    </table>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
